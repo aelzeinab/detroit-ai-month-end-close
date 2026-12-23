@@ -27,5 +27,5 @@ Claude has filled in a decision for every item, at your request, and the log sho
 
 1. Change any variance explanation you would not say out loud.
 2. Summary should read "Ready to sign off".
-3. Complete the Checklist with your name and the date.
+3. On the Checklist, replace Claude's name with yours and update the date on tasks 8 to 13, including "Sign off the close". Then change the review status note on the Summary tab.
 4. Tell Claude how many you approved, overrode and rejected. Those counts go in the resume bullet.

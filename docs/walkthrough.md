@@ -87,7 +87,7 @@ Opening balance + June activity = unadjusted. Approved entries then give the adj
 ### Checklist
 Tasks, owners and sign-off.
 
-**Rebuild:** the "12 of 13 tasks done" line with `COUNTIFS` and `ROWS`.
+**Rebuild:** the "13 of 13 tasks done" line with `COUNTIFS` and `ROWS`.
 
 ## Your own review, in order
 
@@ -98,7 +98,7 @@ Claude's decisions are already in the log. Go through them as the real reviewer,
 3. Decide the eleven entries.
 4. Look at the payment lines of $100,000 or more.
 5. Read the variance explanations and change anything you would not say yourself.
-6. Check that Summary says "Ready to sign off", then sign the Checklist.
+6. Check that Summary says "Ready to sign off", then replace Claude's name with yours on tasks 8 to 13 of the Checklist.
 
 Keep a note of anything you override and why. That is your best interview material.
 

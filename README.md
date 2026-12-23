@@ -38,9 +38,9 @@ Source: [City of Detroit Open Checkbook](https://cityofdetroit.github.io/open-ch
 
 ## Who reviewed it
 
-**Claude prepared this close and also made the 37 review decisions, at the owner's request.** It approved 36 and overrode 1: Lightle Enterprises, $47,700, moved from road materials to operating and sign supplies. The review log names Claude as the reviewer.
+**Claude prepared this close, made the 37 review decisions and signed it off, at the owner's request. No person has reviewed it.** It approved 36 and overrode 1: Lightle Enterprises, $47,700, moved from road materials to operating and sign supplies. The review log and the checklist name Claude, not the owner.
 
-That is not an independent review. The workflow is designed for a person to make these decisions, and that has not happened yet, so the final sign-off is open. Thirteen of the decisions carry an open question. They are listed in `work/2020-06/review_decisions.csv`.
+That is not an independent review. The workflow is designed for a person to make these decisions and sign, and that has not happened yet, so the close does not meet its own rule that the preparer and reviewer must be different. Thirteen of the decisions carry an open question. They are listed in `work/2020-06/review_decisions.csv`.
 
 ![Summary tab](docs/screenshots/01_Summary.png)
 
