@@ -83,7 +83,7 @@ powershell -ExecutionPolicy Bypass -File scripts\export_screenshots.ps1 output\2
 | `work/2020-06` | Cleaned data, cleaning log, findings, and Claude's judgments |
 | `output` | The workbook |
 | `blind_test` | The second set of invented files, its answer key, the resulting workbook and the score |
-| `docs` | Walkthrough, review guide, screenshots, score, and the answer key (do not open before a practice run) |
+| `docs` | Walkthrough, screenshots, score, and the answer key (do not open before a practice run) |
 | `scripts`, `.claude/skills/close` | The workflow |
 
 ## Known limits
