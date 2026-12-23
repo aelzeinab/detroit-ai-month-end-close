@@ -1,0 +1,27 @@
+gl_account,account_name,type,balance_2020_05_31,source_file,source_row
+1010,Cash,Asset,2418650.00,SIM_trial_balance.csv,2
+1310,Prepaid expenses,Asset,91100.00,SIM_trial_balance.csv,3
+1500,Vehicles and equipment,Asset,1389100.00,SIM_trial_balance.csv,4
+1510,Accumulated depreciation,Asset,-555839.64,SIM_trial_balance.csv,5
+1600,Construction in progress - streets,Asset,18240600.00,SIM_trial_balance.csv,6
+2010,Accounts payable,Liability,0.00,SIM_trial_balance.csv,7
+2100,Accrued liabilities,Liability,0.00,SIM_trial_balance.csv,8
+3000,Net position,Equity,-1716728.18,SIM_trial_balance.csv,9
+4000,City funding,Revenue,-54500000.00,SIM_trial_balance.csv,10
+4100,Parking revenue,Revenue,-2350210.88,SIM_trial_balance.csv,11
+5010,Salaries and benefits,Expense,10912400.25,SIM_trial_balance.csv,12
+6010,Waste collection and disposal,Expense,21480300.10,SIM_trial_balance.csv,13
+6020,Road materials,Expense,1204410.77,SIM_trial_balance.csv,14
+6030,Operating and sign supplies,Expense,212480.31,SIM_trial_balance.csv,15
+6040,Uniforms,Expense,96120.44,SIM_trial_balance.csv,16
+6050,Repairs and maintenance,Expense,388210.90,SIM_trial_balance.csv,17
+6060,Security services,Expense,171340.05,SIM_trial_balance.csv,18
+6070,Contract services,Expense,402118.36,SIM_trial_balance.csv,19
+6080,Utilities,Expense,712905.62,SIM_trial_balance.csv,20
+6090,Software and IT services,Expense,298440.18,SIM_trial_balance.csv,21
+6100,Telecommunications,Expense,24610.72,SIM_trial_balance.csv,22
+6110,Small equipment,Expense,61240.00,SIM_trial_balance.csv,23
+6120,Insurance,Expense,208500.00,SIM_trial_balance.csv,24
+6130,Depreciation,Expense,118640.00,SIM_trial_balance.csv,25
+6140,Bank fees,Expense,1290.45,SIM_trial_balance.csv,26
+6150,Building operating costs,Expense,690320.55,SIM_trial_balance.csv,27

@@ -1,0 +1,152 @@
+{
+ "duplicate_open_invoice": [
+  {
+   "keep": "OPN-007",
+   "extra": "OPN-005",
+   "same_amount": true
+  }
+ ],
+ "pdf_not_on_list": [
+  {
+   "vendor": "Fenwarden Facility Services LLC",
+   "invoice_number": "FE-03474",
+   "invoice_date": "2020-07-01",
+   "service": "July 1 to July 31, 2020",
+   "department": "Municipal Parking",
+   "description": "Janitorial service, parking garages, July 2020",
+   "amount": "3244.56",
+   "lines_add_up": "True",
+   "source_file": "SIM_invoice_01.pdf",
+   "source_row": "page 1 of 1",
+   "note": "Compare the service period with the month end"
+  },
+  {
+   "vendor": "Quenby Hollow Aggregate Co",
+   "invoice_number": "QU-02588",
+   "invoice_date": "2020-07-06",
+   "service": "June 3, 2020",
+   "department": "Department of Public Works",
+   "description": "Cold patch asphalt mix",
+   "amount": "12041.49",
+   "lines_add_up": "True",
+   "source_file": "SIM_invoice_04.pdf",
+   "source_row": "page 1 of 1",
+   "note": "Compare the service period with the month end"
+  }
+ ],
+ "amount_differs": [
+  {
+   "line_id": "OPN-010",
+   "file": "SIM_invoice_11.pdf",
+   "pdf": 2894.29,
+   "listed": 2849.29,
+   "difference": -45.0,
+   "same_digits": true,
+   "divisible_by_9": true
+  }
+ ],
+ "june_invoice_without_pdf": [],
+ "vendor_spellings": [
+  {
+   "line_id": "OPN-010",
+   "raw": "Tallow Mere Signs & Striping",
+   "master": "Tallowmere Signs & Striping Inc",
+   "score": "1.0"
+  },
+  {
+   "line_id": "OPN-027",
+   "raw": "TALLOWMERE SIGNS AND STRIPING",
+   "master": "Tallowmere Signs & Striping Inc",
+   "score": "1.0"
+  }
+ ],
+ "in_book_not_bank": [
+  {
+   "reference": "251662",
+   "amount": -21909.53
+  },
+  {
+   "reference": "DEP-0630",
+   "amount": 53870.0
+  }
+ ],
+ "in_bank_not_book": [
+  {
+   "reference": "FEE-0630",
+   "amount": -204.48,
+   "description": "Monthly account service fee"
+  }
+ ],
+ "bank_amount_differs": [],
+ "prior_year_invoice_paid": [
+  {
+   "line_id": "PAY-260232",
+   "vendor": "OTIS ELEVATOR CO",
+   "invoice_date": "2018-05-01",
+   "amount": 275.0
+  }
+ ],
+ "dated_after_payment": [
+  {
+   "line_id": "PAY-300654",
+   "vendor": "COMCAST",
+   "invoice_date": "2020-06-17",
+   "paid": "2020-06-12",
+   "amount": 156.24
+  },
+  {
+   "line_id": "PAY-300748",
+   "vendor": "COMCAST",
+   "invoice_date": "2020-06-15",
+   "paid": "2020-06-12",
+   "amount": 201.85
+  }
+ ],
+ "credits": [
+  {
+   "line_id": "PAY-260673",
+   "vendor": "TWILIO INC",
+   "amount": -7.48
+  },
+  {
+   "line_id": "PAY-329596",
+   "vendor": "TWILIO INC",
+   "amount": -15.22
+  }
+ ],
+ "repeated_payment_line": [],
+ "same_total_different_invoice": [
+  {
+   "vendor": "VERSALIFT MIDWEST LLC",
+   "total": 1528.98,
+   "date": "2020-05-21",
+   "invoices": [
+    "53090",
+    "53091",
+    "53092",
+    "53093"
+   ]
+  },
+  {
+   "vendor": "VERSALIFT MIDWEST LLC",
+   "total": 891.48,
+   "date": "2020-05-21",
+   "invoices": [
+    "53094",
+    "53095",
+    "53096",
+    "53097"
+   ]
+  },
+  {
+   "vendor": "VERSALIFT MIDWEST LLC",
+   "total": 355.98,
+   "date": "2020-04-21",
+   "invoices": [
+    "52911",
+    "52912",
+    "52913"
+   ]
+  }
+ ]
+}

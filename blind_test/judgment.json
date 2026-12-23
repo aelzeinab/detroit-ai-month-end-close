@@ -1,0 +1,971 @@
+{
+ "note": "June 2020 close. Entries and exceptions are based only on the files in inbox/2020-06.",
+ "coding": [
+  {
+   "vendor": "BELL EQUIPMENT COMPANY",
+   "city_object": "*",
+   "cost_center": "*",
+   "invoice_size": "*",
+   "account": 1500,
+   "confidence": "High",
+   "reason": "Vehicle purchase far above the $5,000 capitalization threshold."
+  },
+  {
+   "vendor": "Kerr's Equipment Parts, Sales & Service",
+   "city_object": "*",
+   "cost_center": "*",
+   "invoice_size": "*",
+   "account": 1500,
+   "confidence": "High",
+   "reason": "Vehicle purchase above the $5,000 capitalization threshold."
+  },
+  {
+   "vendor": "MICHIGAN CAT*",
+   "city_object": "*",
+   "cost_center": "*",
+   "invoice_size": "*",
+   "account": 1500,
+   "confidence": "High",
+   "reason": "Vehicle or heavy equipment purchase above the $5,000 threshold."
+  },
+  {
+   "vendor": "VERSALIFT MIDWEST LLC",
+   "city_object": "*",
+   "cost_center": "*",
+   "invoice_size": "*",
+   "account": 6050,
+   "confidence": "Low",
+   "reason": "The City calls these vehicle purchases, but each invoice is under $1,600, below the $5,000 threshold. They look like service visits. If they are upfit costs on new trucks, use 1500."
+  },
+  {
+   "vendor": "CDW GOVERNMENT LLC",
+   "city_object": "Acquisitions Misc",
+   "cost_center": "*",
+   "invoice_size": "*",
+   "account": 6110,
+   "confidence": "Medium",
+   "reason": "Two equipment lines of $4,960 and $2,920. Each is under the $5,000 threshold, so expensed as small equipment."
+  },
+  {
+   "vendor": "CDW GOVERNMENT LLC",
+   "city_object": "*",
+   "cost_center": "*",
+   "invoice_size": "*",
+   "account": 6090,
+   "confidence": "Medium",
+   "reason": "Accessories, software and hardware support on one IT invoice. Kept together as IT cost."
+  },
+  {
+   "vendor": "CINTAS CORPORATION",
+   "city_object": "Oper Supplies-Sign Materials",
+   "cost_center": "*",
+   "invoice_size": "*",
+   "account": 6040,
+   "confidence": "Medium",
+   "reason": "The City coded this as sign materials, but the vendor supplies uniforms and the amount repeats weekly at about $305."
+  },
+  {
+   "vendor": "*",
+   "city_object": "Employee Uniform Expense",
+   "cost_center": "*",
+   "invoice_size": "*",
+   "account": 6040,
+   "confidence": "High",
+   "reason": "City description and vendor both say uniforms."
+  },
+  {
+   "vendor": "TWILIO INC",
+   "city_object": "*",
+   "cost_center": "*",
+   "invoice_size": "*",
+   "account": 6100,
+   "confidence": "Medium",
+   "reason": "Credit memos from a messaging provider. The City's label is Advertising, but the service is telecom."
+  },
+  {
+   "vendor": "J RANCK ELECTRIC INC",
+   "city_object": "*",
+   "cost_center": "*",
+   "invoice_size": "*",
+   "account": 6050,
+   "confidence": "Low",
+   "reason": "An electrical contractor billed as supplies. The invoice number (217040-34) looks like a project draw, so this may belong in 1600. The invoice is needed."
+  },
+  {
+   "vendor": "LIGHTLE ENTERPRISES OF OHIO LLC",
+   "city_object": "*",
+   "cost_center": "*",
+   "invoice_size": "*",
+   "account": 6020,
+   "confidence": "Low",
+   "reason": "The data does not say what was bought. It is charged to street maintenance supplies, so road materials is the best reading."
+  },
+  {
+   "vendor": "AJAX PAVING INDUSTRIES INC",
+   "city_object": "*",
+   "cost_center": "*",
+   "invoice_size": "*",
+   "account": 6020,
+   "confidence": "High",
+   "reason": "Paving vendor, street maintenance supplies."
+  },
+  {
+   "vendor": "CADILLAC ASPHALT LLC",
+   "city_object": "*",
+   "cost_center": "*",
+   "invoice_size": "*",
+   "account": 6020,
+   "confidence": "High",
+   "reason": "Asphalt vendor, street maintenance supplies."
+  },
+  {
+   "vendor": "EDWARD C LEVY DETROIT GROUP",
+   "city_object": "*",
+   "cost_center": "*",
+   "invoice_size": "*",
+   "account": 6020,
+   "confidence": "High",
+   "reason": "Aggregate vendor, street maintenance supplies."
+  },
+  {
+   "vendor": "MDSOLUTIONS INC",
+   "city_object": "*",
+   "cost_center": "*",
+   "invoice_size": "*",
+   "account": 6030,
+   "confidence": "High",
+   "reason": "Sign materials charged to the sign shop."
+  },
+  {
+   "vendor": "CLOVERDALE EQUIPMENT CO",
+   "city_object": "*",
+   "cost_center": "*",
+   "invoice_size": "*",
+   "account": 6030,
+   "confidence": "Medium",
+   "reason": "Parking maintenance supplies. The vendor also does repairs, so 6050 is possible."
+  },
+  {
+   "vendor": "FRED'S KEY SHOP",
+   "city_object": "*",
+   "cost_center": "*",
+   "invoice_size": "*",
+   "account": 6030,
+   "confidence": "Medium",
+   "reason": "Keys or locks for parking maintenance, small amount."
+  },
+  {
+   "vendor": "GREATER DETROIT RESOURCE RECOVERY AUTHORITY",
+   "city_object": "*",
+   "cost_center": "*",
+   "invoice_size": "*",
+   "account": 6010,
+   "confidence": "High",
+   "reason": "Tipping fees are the cost of disposing of collected waste."
+  },
+  {
+   "vendor": "ADVANCED DISPOSAL SERVICES",
+   "city_object": "*",
+   "cost_center": "*",
+   "invoice_size": "*",
+   "account": 6010,
+   "confidence": "High",
+   "reason": "Waste hauler charged to Solid Waste Management."
+  },
+  {
+   "vendor": "GFL Environmental USA Inc",
+   "city_object": "*",
+   "cost_center": "*",
+   "invoice_size": "*",
+   "account": 6010,
+   "confidence": "High",
+   "reason": "Waste hauler charged to Solid Waste Management."
+  },
+  {
+   "vendor": "JHOHMAN LLC DBA LAGARDA SECURITY",
+   "city_object": "Contract Svcs-Other-Misc",
+   "cost_center": "*",
+   "invoice_size": "*",
+   "account": 6060,
+   "confidence": "Medium",
+   "reason": "The City used a general contract code, but this vendor's other invoices are all security services."
+  },
+  {
+   "vendor": "JHOHMAN LLC DBA LAGARDA SECURITY",
+   "city_object": "*",
+   "cost_center": "*",
+   "invoice_size": "*",
+   "account": 6060,
+   "confidence": "High",
+   "reason": "Security company and a security description."
+  },
+  {
+   "vendor": "GIFFELS-WEBSTER ENGINEERS INC",
+   "city_object": "*",
+   "cost_center": "*",
+   "invoice_size": "*",
+   "account": 6070,
+   "confidence": "Medium",
+   "reason": "Small engineering service with no project named. If it supports a street project, use 1600."
+  },
+  {
+   "vendor": "PASSPORT LABS, INC.",
+   "city_object": "*",
+   "cost_center": "*",
+   "invoice_size": "*",
+   "account": 6090,
+   "confidence": "Medium",
+   "reason": "Parking software company charged to meter maintenance. The City's code is general contract services."
+  },
+  {
+   "vendor": "MICHIGAN ENVIRONMENTAL COUNCIL",
+   "city_object": "*",
+   "cost_center": "*",
+   "invoice_size": "*",
+   "account": 6070,
+   "confidence": "Medium",
+   "reason": "A $300 general contract charge. Could be a membership or event fee."
+  },
+  {
+   "vendor": "*",
+   "city_object": "Contract Svcs-Other-Misc",
+   "cost_center": "Parking Violation Bureau*",
+   "invoice_size": "*",
+   "account": 6070,
+   "confidence": "High",
+   "reason": "Towing and storage service."
+  },
+  {
+   "vendor": "FORT WAYNE CONTRACTING",
+   "city_object": "*",
+   "cost_center": "*",
+   "invoice_size": "*",
+   "account": 1600,
+   "confidence": "Medium",
+   "reason": "Street resurfacing contract. Treated as a capital improvement. If it only restores normal condition, it is maintenance (6050)."
+  },
+  {
+   "vendor": "*",
+   "city_object": "Contract Svcs-Construction Inspect",
+   "cost_center": "*",
+   "invoice_size": "*",
+   "account": 1600,
+   "confidence": "Medium",
+   "reason": "Inspection of the resurfacing contract, so it follows that project's treatment."
+  },
+  {
+   "vendor": "SPACKMAN MOSSOP MICHAELS",
+   "city_object": "*",
+   "cost_center": "*",
+   "invoice_size": "*",
+   "account": 1600,
+   "confidence": "Medium",
+   "reason": "Design firm charged to a street bond project."
+  },
+  {
+   "vendor": "*",
+   "city_object": "Major Rep - Impro*",
+   "cost_center": "Major Street Bond*",
+   "invoice_size": "*",
+   "account": 1600,
+   "confidence": "High",
+   "reason": "Improvement cost charged to a bond-funded street project."
+  },
+  {
+   "vendor": "*",
+   "city_object": "Major Rep - Impro*",
+   "cost_center": "DPW Grants",
+   "invoice_size": "*",
+   "account": 1600,
+   "confidence": "Medium",
+   "reason": "Improvement cost charged to grants. The project is not named."
+  },
+  {
+   "vendor": "*",
+   "city_object": "Major Rep - Impro*",
+   "cost_center": "*",
+   "invoice_size": "*",
+   "account": 1600,
+   "confidence": "High",
+   "reason": "Engineering cost charged to a named traffic or bridge improvement."
+  },
+  {
+   "vendor": "GRAND TRUNK WESTERN RAILROAD",
+   "city_object": "*",
+   "cost_center": "*",
+   "invoice_size": "*",
+   "account": 6050,
+   "confidence": "Medium",
+   "reason": "Repairs charged by a railroad to street maintenance, probably crossing work."
+  },
+  {
+   "vendor": "INSTROTEK INC",
+   "city_object": "*",
+   "cost_center": "*",
+   "invoice_size": "*",
+   "account": 6050,
+   "confidence": "High",
+   "reason": "Equipment repair for City Engineers."
+  },
+  {
+   "vendor": "BENTLEY SYSTEMS, INC",
+   "city_object": "*",
+   "cost_center": "*",
+   "invoice_size": "*",
+   "account": 6090,
+   "confidence": "High",
+   "reason": "Engineering software company, purchased computer service."
+  },
+  {
+   "vendor": "STATE OF MICHIGAN",
+   "city_object": "*",
+   "cost_center": "*",
+   "invoice_size": "*",
+   "account": 6080,
+   "confidence": "Medium",
+   "reason": "The City labels it gas for the waste facility. The vendor is the State, so the bill should be checked."
+  },
+  {
+   "vendor": "DETROIT BUILDING AUTHORITY",
+   "city_object": "*",
+   "cost_center": "*",
+   "invoice_size": "*",
+   "account": 6150,
+   "confidence": "Low",
+   "reason": "The label is building operating cost, but it was paid from the Capital Projects fund. If it is garage construction, it should be capitalized."
+  },
+  {
+   "vendor": "OTIS ELEVATOR CO",
+   "city_object": "*",
+   "cost_center": "*",
+   "invoice_size": "*",
+   "account": 6150,
+   "confidence": "High",
+   "reason": "Elevator service in parking buildings."
+  },
+  {
+   "vendor": "COMCAST",
+   "city_object": "*",
+   "cost_center": "*",
+   "invoice_size": "*",
+   "account": 6100,
+   "confidence": "High",
+   "reason": "Telecom provider and description."
+  },
+  {
+   "vendor": "*",
+   "city_object": "Utilities*",
+   "cost_center": "*",
+   "invoice_size": "*",
+   "account": 6080,
+   "confidence": "High",
+   "reason": "City description and vendor both say utilities."
+  }
+ ],
+ "open_invoice_coding": [
+  {
+   "description": "*sign*panels*",
+   "account": 6030,
+   "reason": "Sign supplies."
+  },
+  {
+   "description": "*decals*",
+   "account": 6030,
+   "reason": "Sign and meter supplies."
+  },
+  {
+   "description": "*parking zone signs*",
+   "account": 6030,
+   "reason": "Sign supplies."
+  },
+  {
+   "description": "*uniform*",
+   "account": 6040,
+   "reason": "Uniforms."
+  },
+  {
+   "description": "*jackets*",
+   "account": 6040,
+   "reason": "Uniforms."
+  },
+  {
+   "description": "*rain gear*",
+   "account": 6040,
+   "reason": "Work clothing."
+  },
+  {
+   "description": "*street reconstruction project*",
+   "account": 1600,
+   "reason": "Design and survey cost of a street capital project."
+  },
+  {
+   "description": "Janitorial*",
+   "account": 6150,
+   "reason": "Cost of running the garages."
+  },
+  {
+   "description": "Garage window*",
+   "account": 6150,
+   "reason": "Cost of running the garages."
+  },
+  {
+   "description": "Stairwell light*",
+   "account": 6150,
+   "reason": "Upkeep of the garage building; 6050 is possible."
+  },
+  {
+   "description": "*hosting*",
+   "account": 6090,
+   "reason": "Hosted software."
+  },
+  {
+   "description": "*software support*",
+   "account": 6090,
+   "reason": "Software support."
+  },
+  {
+   "description": "*device support*",
+   "account": 6090,
+   "reason": "IT device support."
+  },
+  {
+   "description": "*asphalt*",
+   "account": 6020,
+   "reason": "Road material."
+  },
+  {
+   "description": "*road salt*",
+   "account": 6020,
+   "reason": "Road material."
+  },
+  {
+   "description": "*limestone*",
+   "account": 6020,
+   "reason": "Road material."
+  },
+  {
+   "description": "*sand*",
+   "account": 6020,
+   "reason": "Road material."
+  },
+  {
+   "description": "*repair*",
+   "account": 6050,
+   "reason": "Repair work."
+  },
+  {
+   "description": "*battery replacement*",
+   "account": 6050,
+   "reason": "Vehicle repair parts."
+  },
+  {
+   "description": "*tire service*",
+   "account": 6050,
+   "reason": "Vehicle maintenance."
+  },
+  {
+   "description": "*maintenance*",
+   "account": 6050,
+   "reason": "Maintenance work."
+  },
+  {
+   "description": "*signal cabinet parts*",
+   "account": 6050,
+   "reason": "Repair parts. See the exception on MA-04976."
+  }
+ ],
+ "journal_entries": [
+  {
+   "id": "JE-01",
+   "kind": "duplicate",
+   "ref": "OPN-027",
+   "department": "Department of Public Works",
+   "debit": 2010,
+   "credit": 6020,
+   "title": "Remove duplicate invoice QU-4217 (same as QU-04217)",
+   "source": "SIM_ap_open_invoices.csv, rows 17 and 28; SIM_invoice_12.pdf",
+   "confidence": "High",
+   "reason": "Same vendor, date, amount and description. Only the zero in the number differs, and there is one PDF, numbered QU-04217."
+  },
+  {
+   "id": "JE-02",
+   "kind": "duplicate",
+   "ref": "OPN-028",
+   "department": "Municipal Parking",
+   "debit": 2010,
+   "credit": 6050,
+   "title": "Remove duplicate invoice MA04994 (same as MA-04994)",
+   "source": "SIM_ap_open_invoices.csv, rows 2 and 29; SIM_invoice_02.pdf",
+   "confidence": "High",
+   "reason": "Same vendor, date, amount and description. Only the hyphen differs, and there is one PDF, numbered MA-04994."
+  },
+  {
+   "id": "JE-03",
+   "kind": "amount",
+   "ref": "OPN-020",
+   "department": "Department of Public Works",
+   "debit": 2010,
+   "credit": 6050,
+   "title": "Correct BR-07521 from 8,443.11 to 8,434.11",
+   "source": "SIM_ap_open_invoices.csv, row 21; SIM_invoice_07.pdf",
+   "confidence": "High",
+   "reason": "The list says 8,443.11 and the PDF says 8,434.11. The PDF lines add to its total. Two digits were swapped, overstating cost by 9.00."
+  },
+  {
+   "id": "JE-04",
+   "kind": "department",
+   "ref": "OPN-021",
+   "department": "Department of Public Works",
+   "debit": 6050,
+   "credit": 6050,
+   "title": "Move MA-05038 from Municipal Parking to Public Works",
+   "source": "SIM_ap_open_invoices.csv, row 22; SIM_invoice_10.pdf",
+   "confidence": "High",
+   "reason": "The PDF is billed to Public Works and the work is traffic signal maintenance. The list charges Municipal Parking.",
+   "debit_department": "Department of Public Works",
+   "credit_department": "Municipal Parking"
+  },
+  {
+   "id": "JE-05",
+   "kind": "cutoff",
+   "ref": "OPN-015",
+   "department": "Municipal Parking",
+   "debit": 2010,
+   "credit": 6150,
+   "title": "Remove July janitorial invoice FE-05479 from June",
+   "source": "SIM_ap_open_invoices.csv, row 16; SIM_invoice_03.pdf",
+   "confidence": "High",
+   "reason": "Invoice dated July 1 for service July 1 to July 31. It is a July cost. The June service is on FE-05429."
+  },
+  {
+   "id": "JE-06",
+   "kind": "accrual",
+   "ref": "FE-05457",
+   "department": "Municipal Parking",
+   "debit": 6150,
+   "credit": 2100,
+   "title": "Accrue June elevator service, FE-05457",
+   "source": "SIM_invoice_05.pdf; not on SIM_ap_open_invoices.csv",
+   "confidence": "High",
+   "reason": "Dated July 3, but the work was done June 1. It is not on the open list or in June payments."
+  },
+  {
+   "id": "JE-07",
+   "kind": "accrual",
+   "ref": "TA-07041",
+   "department": "Department of Public Works",
+   "debit": 6030,
+   "credit": 2100,
+   "title": "Accrue June sign blanks and posts, TA-07041",
+   "source": "SIM_invoice_11.pdf; not on SIM_ap_open_invoices.csv",
+   "confidence": "High",
+   "reason": "Dated July 5, but the work was done June 6. It is not on the open list or in June payments."
+  },
+  {
+   "id": "JE-08",
+   "kind": "bank",
+   "ref": "FEE-0630",
+   "department": "Department of Public Works",
+   "debit": 6140,
+   "credit": 1010,
+   "title": "Record June bank service fee, FEE-0630",
+   "source": "SIM_bank_statement.pdf, page 2, 06/30/2020",
+   "confidence": "High",
+   "reason": "On the statement and not in the books. Charged to Public Works because only that department has a bank fee budget; the statement does not name a department."
+  },
+  {
+   "id": "JE-09",
+   "kind": "depreciation",
+   "ref": "Department of Public Works",
+   "department": "Department of Public Works",
+   "debit": 6130,
+   "credit": 1510,
+   "title": "June depreciation, Department of Public Works",
+   "source": "SIM_fixed_assets.csv",
+   "confidence": "High",
+   "reason": "Straight line from the register, starting the month after service. FA-004 is fully depreciated, so it adds nothing."
+  },
+  {
+   "id": "JE-10",
+   "kind": "depreciation",
+   "ref": "Municipal Parking",
+   "department": "Municipal Parking",
+   "debit": 6130,
+   "credit": 1510,
+   "title": "June depreciation, Municipal Parking",
+   "source": "SIM_fixed_assets.csv",
+   "confidence": "High",
+   "reason": "Straight line from the register, starting the month after service."
+  },
+  {
+   "id": "JE-11",
+   "kind": "prepaid",
+   "ref": "PP-01",
+   "department": "Department of Public Works",
+   "debit": 6120,
+   "credit": 1310,
+   "title": "June expense for prepaid PP-01, fleet insurance",
+   "source": "SIM_prepaids.csv",
+   "confidence": "High",
+   "reason": "Last month of a 12-month policy; the balance goes to zero."
+  },
+  {
+   "id": "JE-12",
+   "kind": "prepaid",
+   "ref": "PP-02",
+   "department": "Department of Public Works",
+   "debit": 6090,
+   "credit": 1310,
+   "title": "June expense for prepaid PP-02, pavement software",
+   "source": "SIM_prepaids.csv",
+   "confidence": "High",
+   "reason": "One of 12 months."
+  },
+  {
+   "id": "JE-13",
+   "kind": "prepaid",
+   "ref": "PP-03",
+   "department": "Municipal Parking",
+   "debit": 6120,
+   "credit": 1310,
+   "title": "June expense for prepaid PP-03, garage insurance",
+   "source": "SIM_prepaids.csv",
+   "confidence": "High",
+   "reason": "One of 12 months."
+  },
+  {
+   "id": "JE-14",
+   "kind": "prepaid",
+   "ref": "PP-04",
+   "department": "Municipal Parking",
+   "debit": 6090,
+   "credit": 1310,
+   "title": "June expense for prepaid PP-04, citation software",
+   "source": "SIM_prepaids.csv",
+   "confidence": "High",
+   "reason": "One of 12 months."
+  }
+ ],
+ "exceptions": [
+  {
+   "id": "EX-01",
+   "title": "June waste bills are not recorded: Advanced Disposal, GFL and GDRRA",
+   "source": "REAL_detroit_open_checkbook.csv, invoices VM0002056584, 44688932 and 31-MAY-2020",
+   "amount": 3147328.45,
+   "suggestion": "Get the June bills and accrue them if unpaid at June 30",
+   "confidence": "Low",
+   "reason": "The amount is the May bills paid in June, not an estimate of June. All three are dated May 31 and paid June 26. No June bill is on the open list or among the PDFs, although this is year end."
+  },
+  {
+   "id": "EX-02",
+   "title": "June utility bills are not recorded: DTE Energy and Board of Water",
+   "source": "REAL_detroit_open_checkbook.csv, DTE bills dated May 4-6 and water bills dated May 28",
+   "amount": 97822.67,
+   "suggestion": "Get the June bills and accrue them if unpaid at June 30",
+   "confidence": "Low",
+   "reason": "The amount is the May-dated bills paid in June, not an estimate of June. No later bill is in the files."
+  },
+  {
+   "id": "EX-03",
+   "title": "Wages earned after the June 26 payroll may be unrecorded (PAY-0626, PAY-0626P)",
+   "source": "SIM_other_cash_activity.csv, rows 5 and 6",
+   "amount": 0.0,
+   "suggestion": "Get the payroll register and accrue unpaid June days",
+   "confidence": "Low",
+   "reason": "Accrued liabilities have no payroll amount at year end. The files do not give the pay period end, so no amount is proposed."
+  },
+  {
+   "id": "EX-04",
+   "title": "14 open invoices dated before June have no PDF",
+   "source": "SIM_ap_open_invoices.csv: BR-07506, FE-05393, TA-06951, MA-04976, BR-07465, CO-02320, PE-04724, QU-04168, VA-07733, TA-06907, VA-07792, QU-04172, FE-05398, PE-04687",
+   "amount": 57629.65,
+   "suggestion": "Get the invoices before paying",
+   "confidence": "Low",
+   "reason": "The recorded amounts could not be checked. They stay in accounts payable at the listed amount."
+  },
+  {
+   "id": "EX-05",
+   "title": "Three open invoices are more than 60 days past due: QU-04168, TA-06907, PE-04687",
+   "source": "SIM_ap_open_invoices.csv, rows 12, 15 and 27",
+   "amount": 12772.31,
+   "suggestion": "Ask each vendor for a statement; check for a dispute or earlier payment",
+   "confidence": "Low",
+   "reason": "QU-04168 is 6,438.11, TA-06907 is 4,527.64 and PE-04687 is 1,806.56. The files do not say why they are unpaid. Vendor statements would settle it."
+  },
+  {
+   "id": "EX-06",
+   "title": "Signal cabinet parts on MA-04976 are over the $5,000 capitalization line",
+   "source": "SIM_ap_open_invoices.csv, row 6",
+   "amount": 5968.42,
+   "suggestion": "Leave in 6050 unless the invoice shows a new cabinet",
+   "confidence": "Low",
+   "reason": "Recorded as repairs. There is no PDF, so it is unclear whether these are spare parts or one capital item."
+  },
+  {
+   "id": "EX-07",
+   "title": "CDW invoice VKL2912A: two equipment lines just under $5,000",
+   "source": "REAL_detroit_open_checkbook.csv, invoice VKL2912A",
+   "amount": 7880.0,
+   "suggestion": "Leave in 6110 unless the lines form one asset",
+   "confidence": "Low",
+   "reason": "Lines of 4,960.00 and 2,920.00 on one invoice totalling 8,881.11. If they are one item, it belongs in 1500. The invoice would settle it."
+  },
+  {
+   "id": "EX-08",
+   "title": "Items not yet on the bank statement: checks 251291, 251454, 251599 and deposit DEP-0630",
+   "source": "Bank Rec; SIM_bank_statement.pdf",
+   "amount": 62838.68,
+   "suggestion": "Confirm they clear on the July statement",
+   "confidence": "High",
+   "reason": "Timing items, no entry. The amount is the three checks: 16,083.97, 22,843.00 and 23,911.71. The deposit is 31,818.59."
+  },
+  {
+   "id": "EX-09",
+   "title": "Fort Wayne Contracting PW6981#5 was paid six months after its date",
+   "source": "REAL_detroit_open_checkbook.csv, row 2",
+   "amount": 1113750.52,
+   "suggestion": "Check the pay estimate and why it was held",
+   "confidence": "Low",
+   "reason": "Dated 2019-12-16 and paid 2020-06-19. It is one of the largest payments of the month. The year is the same, so no entry is proposed."
+  },
+  {
+   "id": "EX-10",
+   "title": "Old Otis Elevator invoices paid in June: CVD04075518 and CVD04075719",
+   "source": "REAL_detroit_open_checkbook.csv, rows 26 and 28",
+   "amount": 550.0,
+   "suggestion": "Check that they were not paid before",
+   "confidence": "Low",
+   "reason": "Both are 275.00, dated 2018-05-01 and 2019-07-01. The first belongs to an earlier fiscal year. Older payment files would settle it."
+  },
+  {
+   "id": "EX-11",
+   "title": "Kerr's 17824-2 and Michigan CAT ES11065187 are only partly in this data",
+   "source": "REAL_detroit_open_checkbook.csv, invoices 17824-2 and ES11065187",
+   "amount": 110072.08,
+   "suggestion": "Confirm who paid the rest and the full cost of each asset",
+   "confidence": "Low",
+   "reason": "Recorded 23,911.71 of a 115,575.06 invoice and 86,160.37 of a 97,998.00 invoice. The rest may be charged to other departments."
+  },
+  {
+   "id": "EX-12",
+   "title": "Bentley Systems invoice 48096726 may cover more than June",
+   "source": "REAL_detroit_open_checkbook.csv, row 68",
+   "amount": 15950.56,
+   "suggestion": "Get the invoice; move any later months to prepaid",
+   "confidence": "Low",
+   "reason": "Software is often billed for a term, and the data gives no service period. It is expensed in full for now."
+  },
+  {
+   "id": "EX-13",
+   "title": "Lagarda Security invoice 20.99786 has a date that does not fit its number",
+   "source": "REAL_detroit_open_checkbook.csv, rows 126 and 127",
+   "amount": 2702.4,
+   "suggestion": "Check the service week against 20.99907 and 20.100027",
+   "confidence": "Low",
+   "reason": "It is dated June 1, but nearby numbers are dated May 11. The total repeats weekly, so it may be a separate week with a wrong date rather than a duplicate."
+  },
+  {
+   "id": "EX-14",
+   "title": "Giorgi Concrete invoice numbers PW760010 and PW76001R are nearly the same",
+   "source": "REAL_detroit_open_checkbook.csv, rows 18 and 21",
+   "amount": 66598.83,
+   "suggestion": "Compare the two pay estimates",
+   "confidence": "Low",
+   "reason": "Amounts are 28,750.00 and 37,848.83 with different dates, so they are probably separate billings. The R could mean a revision."
+  },
+  {
+   "id": "EX-15",
+   "title": "Two Comcast bills are dated after they were paid",
+   "source": "REAL_detroit_open_checkbook.csv, lines PAY-300654 and PAY-300748",
+   "amount": 358.09,
+   "suggestion": "Accept if billed ahead",
+   "confidence": "Medium",
+   "reason": "Paid June 12, dated June 17 (156.24) and June 15 (201.85). The invoice numbers say JUN 2020, so the cost fits June."
+  },
+  {
+   "id": "EX-16",
+   "title": "Depreciation expense to May 31 is lower than the asset register supports",
+   "source": "SIM_trial_balance.csv, accounts 6130 and 1510; SIM_fixed_assets.csv",
+   "amount": 22598.2,
+   "suggestion": "Get the monthly depreciation entries for July to May",
+   "confidence": "Low",
+   "reason": "The register gives 141,238.20 for July 2019 to May 2020; the ledger shows 118,640.00. Accumulated depreciation agrees with the register, so the other side of the difference is unknown. No entry is proposed."
+  }
+ ],
+ "checklist": [
+  {
+   "task": "Read raw files and record sources",
+   "owner": "Claude (AI)",
+   "status": "Done",
+   "where": "work/2020-06"
+  },
+  {
+   "task": "Clean dates, amounts and vendor names",
+   "owner": "Claude (AI)",
+   "status": "Done",
+   "where": "work/2020-06/cleaning_log.csv"
+  },
+  {
+   "task": "Suggest an account for each payment",
+   "owner": "Claude (AI)",
+   "status": "Done",
+   "where": "AI Review Log"
+  },
+  {
+   "task": "Match the bank statement to the books",
+   "owner": "Claude (AI)",
+   "status": "Done",
+   "where": "Bank Rec"
+  },
+  {
+   "task": "Compare invoice PDFs with the open invoice list",
+   "owner": "Claude (AI)",
+   "status": "Done",
+   "where": "AP Aging and Spend"
+  },
+  {
+   "task": "Draft adjusting entries",
+   "owner": "Claude (AI)",
+   "status": "Done",
+   "where": "Journal Entries"
+  },
+  {
+   "task": "Explain variances over the threshold",
+   "owner": "Claude (AI)",
+   "status": "Done",
+   "where": "Budget vs Actual"
+  },
+  {
+   "task": "Review low-confidence and large coding suggestions",
+   "owner": "Asaad El-Zeinab",
+   "status": "Not started",
+   "where": "AI Review Log, Type = Coding"
+  },
+  {
+   "task": "Decide each exception",
+   "owner": "Asaad El-Zeinab",
+   "status": "Not started",
+   "where": "AI Review Log, Type = Exception"
+  },
+  {
+   "task": "Approve, override or reject each entry",
+   "owner": "Asaad El-Zeinab",
+   "status": "Not started",
+   "where": "AI Review Log, Type = Journal entry"
+  },
+  {
+   "task": "Read and correct the variance explanations",
+   "owner": "Asaad El-Zeinab",
+   "status": "Not started",
+   "where": "Budget vs Actual"
+  },
+  {
+   "task": "Confirm every tie-out shows OK",
+   "owner": "Asaad El-Zeinab",
+   "status": "Not started",
+   "where": "Summary"
+  },
+  {
+   "task": "Sign off the close",
+   "owner": "Asaad El-Zeinab",
+   "status": "Not started",
+   "where": "Summary"
+  }
+ ],
+ "about": [
+  "Portfolio project. The two departments' June 2020 vendor payments are real and public. The bank, budget, opening balances, assets, prepaids, open invoices and their vendors are invented.",
+  "The City says its Open Checkbook data is unaudited and cannot be compared with its other financial reports. This practice ledger is not a City financial statement.",
+  "Practice accounting rule: vendor costs are recorded when paid during the year, and unpaid June invoices are recorded at the June 30 year end. Equipment of $5,000 or more is capitalized.",
+  "The invented ledger uses business-style accounting, including depreciation. City governmental funds follow different rules."
+ ],
+ "chart_categories": [
+  [
+   "Waste collection",
+   [
+    6010
+   ]
+  ],
+  [
+   "Street projects",
+   [
+    1600
+   ]
+  ],
+  [
+   "Salaries and benefits",
+   [
+    5010
+   ]
+  ],
+  [
+   "Vehicles and equipment",
+   [
+    1500
+   ]
+  ],
+  [
+   "Road materials",
+   [
+    6020
+   ]
+  ],
+  [
+   "Building operating costs",
+   [
+    6150
+   ]
+  ],
+  [
+   "Utilities",
+   [
+    6080
+   ]
+  ],
+  [
+   "Everything else",
+   [
+    6030,
+    6040,
+    6050,
+    6060,
+    6070,
+    6090,
+    6100,
+    6110,
+    6120,
+    6130,
+    6140
+   ]
+  ]
+ ],
+ "variance_explanations": {
+  "Department of Public Works|1500": {
+   "actual": 828017.08,
+   "text": "Three vendors: Bell Equipment 717,945.00, Michigan CAT 86,160.37 and Kerr's 23,911.71. The files do not say what the budget covered. Ask which planned purchase was not paid in June."
+  },
+  "Department of Public Works|1600": {
+   "actual": 2426967.62,
+   "text": "The largest costs are Fort Wayne 1,131,670.52 and Angelo Iafrate 681,913.43. Open invoices add 33,784.69. Ask which projects billed less than planned or have unbilled June work."
+  },
+  "Department of Public Works|5010": {
+   "actual": 821468.92,
+   "text": "Two payrolls: 412,350.18 on June 12 and 409,118.74 on June 26. The files do not say why this is above budget. Ask for the payroll register, and check the split with Parking, which is under budget."
+  },
+  "Department of Public Works|6010": {
+   "actual": 3147328.45,
+   "text": "Three May bills paid in June: Advanced Disposal 1,225,633.41, GDRRA 1,066,972.40 and GFL 854,722.64. No June bills are recorded (EX-01), so this is not June's cost."
+  },
+  "Department of Public Works|6020": {
+   "actual": 205882.22,
+   "text": "Payments of 161,766.44 plus open invoices of 44,115.78 after removing the duplicate QU-4217. Open invoices from before June (QU-04168, QU-04172) add 14,037.93. Lightle's 47,700.00 is coded here with low confidence."
+  },
+  "Department of Public Works|6050": {
+   "actual": 88347.61,
+   "text": "Two payments make up most of it: J Ranck Electric 27,942.92 (low-confidence coding, may be a project cost) and Grand Trunk 22,843.00. Moving MA-05038 here adds 6,692.91. Ask for both invoices."
+  },
+  "Municipal Parking|5010": {
+   "actual": 192112.86,
+   "text": "Two payrolls: 96,240.55 on June 12 and 95,872.31 on June 26. The files do not say why this is under budget. Ask for the payroll register and check the split with Public Works."
+  }
+ }
+}

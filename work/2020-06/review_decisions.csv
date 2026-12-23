@@ -1,0 +1,38 @@
+id,decision,override,note
+JE-01,Approve,,Both list rows and the single PDF (SIM_invoice_08) checked. One copy removed.
+JE-02,Approve,,"PDF shows 2,894.29 and the list shows 2,849.29."
+JE-03,Approve,,"PDF describes crushed limestone. Road material, not a repair."
+JE-04,Approve,,"PDF shows work on June 3, invoice dated July 6. Not on the list."
+JE-05,Approve,,Fee of 204.48 is on the bank statement on June 30 and not in the books.
+JE-06,Approve,,"Monthly amounts recalculated from cost, salvage and life. They agree."
+JE-07,Approve,,"Monthly amounts recalculated from cost, salvage and life. They agree."
+JE-08,Approve,,Contract amount divided by 12 months agrees.
+JE-09,Approve,,Contract amount divided by 12 months agrees.
+JE-10,Approve,,Contract amount divided by 12 months agrees.
+JE-11,Approve,,Contract amount divided by 12 months agrees.
+EX-01,Approve,,Agree no entry without a bill. OPEN: get the June waste bills. Likely material.
+EX-02,Approve,,"Agree no entry. PW-7600 is a City sidewalk contract, so the numbers look like contract plus payment number. OPEN: see both invoices."
+EX-03,Approve,,Eleven different numbers in sequence. No sign of a double payment.
+EX-04,Approve,,Agree no entry. OPEN: ask why it was held for six months.
+EX-05,Approve,,$275 is trivial.
+EX-06,Approve,,$358.09 in total. Dates look like due dates.
+EX-07,Approve,,Same vendor. All three use TA invoice numbers.
+EX-08,Approve,,Service period is July 1 to 31.
+EX-09,Approve,,Timing item. OPEN: check that it clears in July.
+EX-10,Approve,,Timing item. OPEN: check that it clears in July.
+EX-11,Approve,,"Agree no entry until the cause is known. OPEN: ledger expense is 22,598.20 below the register."
+EX-12,Approve,,Agree no entry without a bill. OPEN: get the June utility bills.
+C-001,Approve,,"Kept as building cost because the chart has no account for building projects. OPEN: the invoice numbers and the Capital Projects fund point to garage construction, which would be capitalized."
+C-005,Approve,,"Kept as building cost because the chart has no account for building projects. OPEN: the invoice numbers and the Capital Projects fund point to garage construction, which would be capitalized."
+C-002,Override,6030,"Lightle sells traffic safety products: signs, cones, barricades. That is operating and sign supplies, not road material."
+C-003,Approve,,"Nothing public settles it, so the suggestion stands. OPEN: see invoice 217040-34."
+C-004,Approve,,"Every invoice is under the $5,000 line. OPEN: confirm they are not upfit costs on new trucks."
+C-006,Approve,,"Every invoice is under the $5,000 line. OPEN: confirm they are not upfit costs on new trucks."
+C-007,Approve,,"Charged to a resurfacing contract and treated as capital. OPEN: a City report lists PW-6981 under sidewalks, so confirm the scope."
+C-025,Approve,,Waste vendor and waste cost center agree.
+C-026,Approve,,Waste vendor and waste cost center agree.
+C-027,Approve,,Waste vendor and waste cost center agree.
+C-028,Approve,,Bond-funded street project.
+C-031,Approve,,Bond-funded street project.
+C-029,Approve,,"Vehicle purchases far above the $5,000 line."
+C-032,Approve,,"Vehicle purchases far above the $5,000 line."

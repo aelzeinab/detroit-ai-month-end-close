@@ -1,0 +1,28 @@
+line_id,vendor,vendor_raw,vendor_score,invoice_number,invoice_date,due_date,amount,department,recorded_account,description,source_file,source_row
+OPN-001,Marrowby Traffic Controls LLC,Marrowby Traffic Controls LLC,1.0,MA-07583,2020-06-03,2020-07-03,7670.57,Department of Public Works,6050,Traffic signal maintenance call-outs,SIM_ap_open_invoices.csv,2
+OPN-002,Brindlewick Fleet Parts LLC,Brindlewick Fleet Parts LLC,1.0,BR-03383,2020-06-24,2020-07-24,7096.9,Department of Public Works,6050,"Brake and hydraulic repair, refuse truck 214",SIM_ap_open_invoices.csv,3
+OPN-003,Vantry Lane Software Inc,Vantry Lane Software Inc,1.0,VA-04603,2020-05-26,2020-06-25,3594.78,Municipal Parking,6090,Handheld device support,SIM_ap_open_invoices.csv,4
+OPN-004,Tallowmere Signs & Striping Inc,Tallowmere Signs & Striping Inc,1.0,TA-05363,2020-06-09,2020-07-09,7217.83,Department of Public Works,6030,Reflective sign blanks and posts,SIM_ap_open_invoices.csv,5
+OPN-005,Fenwarden Facility Services LLC,Fenwarden Facility Services LLC,1.0,FE03435,2020-06-26,2020-07-26,7948.46,Municipal Parking,6150,"Janitorial service, parking garages, June 2020",SIM_ap_open_invoices.csv,6
+OPN-006,Pellworth Uniform Supply Co,Pellworth Uniform Supply Co,1.0,PE-02375,2020-03-12,2020-04-11,4487.86,Department of Public Works,6040,Rain gear,SIM_ap_open_invoices.csv,7
+OPN-007,Fenwarden Facility Services LLC,Fenwarden Facility Services LLC,1.0,FE-03435,2020-06-26,2020-07-26,7948.46,Municipal Parking,6150,"Janitorial service, parking garages, June 2020",SIM_ap_open_invoices.csv,8
+OPN-008,Brindlewick Fleet Parts LLC,Brindlewick Fleet Parts LLC,1.0,BR-03325,2020-05-14,2020-06-13,5225.64,Department of Public Works,6050,Alternator and battery replacement,SIM_ap_open_invoices.csv,9
+OPN-009,Quenby Hollow Aggregate Co,Quenby Hollow Aggregate Co,1.0,QU-02501,2020-06-09,2020-07-09,11477.29,Department of Public Works,6050,"Crushed limestone, 21AA, delivered",SIM_ap_open_invoices.csv,10
+OPN-010,Tallowmere Signs & Striping Inc,Tallow Mere Signs & Striping,1.0,TA-05410,2020-06-26,2020-07-26,2849.29,Municipal Parking,6030,Replacement parking zone signs,SIM_ap_open_invoices.csv,11
+OPN-011,Brindlewick Fleet Parts LLC,Brindlewick Fleet Parts LLC,1.0,BR-03376,2020-06-08,2020-07-08,5005.8,Department of Public Works,6050,"Preventive maintenance service, street sweepers",SIM_ap_open_invoices.csv,12
+OPN-012,Brindlewick Fleet Parts LLC,Brindlewick Fleet Parts LLC,1.0,BR-03311,2020-04-19,2020-05-19,2134.66,Department of Public Works,6050,"Tire service, packer trucks",SIM_ap_open_invoices.csv,13
+OPN-013,Quenby Hollow Aggregate Co,Quenby Hollow Aggregate Co,1.0,QU-02442,2020-03-24,2020-04-23,7189.51,Department of Public Works,6020,"Road salt, spring top-up",SIM_ap_open_invoices.csv,14
+OPN-014,Fenwarden Facility Services LLC,Fenwarden Facility Services LLC,1.0,FE-03394,2020-06-06,2020-07-06,3885.88,Municipal Parking,6150,Garage elevator inspection and service,SIM_ap_open_invoices.csv,15
+OPN-015,Pellworth Uniform Supply Co,Pellworth Uniform Supply Co,1.0,PE-02418,2020-05-23,2020-06-22,2774.76,Municipal Parking,6040,Enforcement officer jackets,SIM_ap_open_invoices.csv,16
+OPN-016,Pellworth Uniform Supply Co,Pellworth Uniform Supply Co,1.0,PE-02430,2020-06-22,2020-07-22,3858.86,Department of Public Works,6040,Work uniforms and safety vests,SIM_ap_open_invoices.csv,17
+OPN-017,Vantry Lane Software Inc,Vantry Lane Software Inc,1.0,VA-04634,2020-06-19,2020-07-19,5498.56,Municipal Parking,6090,"Permit system hosting, June 2020",SIM_ap_open_invoices.csv,18
+OPN-018,Marrowby Traffic Controls LLC,Marrowby Traffic Controls LLC,1.0,MA-07604,2020-06-14,2020-07-14,4880.0,Municipal Parking,6050,Pay station keypad repairs,SIM_ap_open_invoices.csv,19
+OPN-019,Quenby Hollow Aggregate Co,Quenby Hollow Aggregate Co,1.0,QU-02461,2020-05-20,2020-06-19,3274.16,Department of Public Works,6020,Concrete sand,SIM_ap_open_invoices.csv,20
+OPN-020,Fenwarden Facility Services LLC,Fenwarden Facility Services LLC,1.0,FE-03337,2020-05-03,2020-06-02,5098.1,Municipal Parking,6150,Stairwell light repair,SIM_ap_open_invoices.csv,21
+OPN-021,Corrowdale Engineering Group,Corrowdale Engineering Group,1.0,CO-01650,2020-06-27,2020-07-27,34245.76,Department of Public Works,1600,"Design services, street reconstruction project",SIM_ap_open_invoices.csv,22
+OPN-022,Fenwarden Facility Services LLC,Fenwarden Facility Services LLC,1.0,FE-03307,2020-04-27,2020-05-27,661.89,Municipal Parking,6150,Garage window cleaning,SIM_ap_open_invoices.csv,23
+OPN-023,Marrowby Traffic Controls LLC,Marrowby Traffic Controls LLC,1.0,MA-07562,2020-05-17,2020-06-16,4609.89,Department of Public Works,6050,Signal cabinet parts,SIM_ap_open_invoices.csv,24
+OPN-024,Corrowdale Engineering Group,Corrowdale Engineering Group,1.0,CO-01612,2020-04-08,2020-05-08,4064.91,Department of Public Works,1600,"Survey work, street reconstruction project",SIM_ap_open_invoices.csv,25
+OPN-025,Tallowmere Signs & Striping Inc,Tallowmere Signs & Striping Inc,1.0,TA-05249,2020-02-25,2020-03-26,5555.34,Municipal Parking,6030,Meter decals,SIM_ap_open_invoices.csv,26
+OPN-026,Vantry Lane Software Inc,Vantry Lane Software Inc,1.0,VA-04543,2020-05-09,2020-06-08,5728.02,Department of Public Works,6090,Route planning software support,SIM_ap_open_invoices.csv,27
+OPN-027,Tallowmere Signs & Striping Inc,TALLOWMERE SIGNS AND STRIPING,1.0,TA-05305,2020-05-06,2020-06-05,1496.54,Department of Public Works,6030,Street name sign panels,SIM_ap_open_invoices.csv,28

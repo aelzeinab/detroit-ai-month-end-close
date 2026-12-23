@@ -1,0 +1,6 @@
+source_file,source_row,field,raw,clean,why
+REAL_detroit_open_checkbook.csv,all,accounting_date,26/6/2020,2020-06-26,Text dates are day/month/year; parts above 12 always come first
+REAL_detroit_open_checkbook.csv,all,period_name,2020-06-20,(not used),"The source stored 'Jun-20' as 20 June 2020, so this column is not a real date"
+SIM_ap_open_invoices.csv,11,vendor,Tallow Mere Signs & Striping,Tallowmere Signs & Striping Inc,Likely the same vendor (similarity 1.0)
+SIM_ap_open_invoices.csv,28,vendor,TALLOWMERE SIGNS AND STRIPING,Tallowmere Signs & Striping Inc,Likely the same vendor (similarity 1.0)
+SIM_ap_open_invoices.csv,all,"invoice_date, due_date, amount","three date styles, $ and commas","YYYY-MM-DD, plain numbers",Slash dates read as month/day; every due date is then exactly 30 days later

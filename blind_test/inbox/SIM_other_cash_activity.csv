@@ -1,0 +1,11 @@
+date,reference,description,department,gl_account,amount
+2020-06-02,TRF-0602,City funding transfer,Department of Public Works,4000,7600000.0
+2020-06-12,PAY-0612,Payroll,Department of Public Works,5010,-412350.18
+2020-06-12,PAY-0612P,Payroll,Municipal Parking,5010,-96240.55
+2020-06-26,PAY-0626,Payroll,Department of Public Works,5010,-409118.74
+2020-06-26,PAY-0626P,Payroll,Municipal Parking,5010,-95872.31
+2020-06-05,DEP-0605,Parking receipts,Municipal Parking,4100,43603.59
+2020-06-12,DEP-0612,Parking receipts,Municipal Parking,4100,58403.24
+2020-06-19,DEP-0619,Parking receipts,Municipal Parking,4100,39172.31
+2020-06-26,DEP-0626,Parking receipts,Municipal Parking,4100,53679.38
+2020-06-30,DEP-0630,Parking receipts,Municipal Parking,4100,31818.59

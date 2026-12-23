@@ -1,0 +1,31 @@
+{
+  "month": "2020-06",
+  "bank_opening": 2418650.0,
+  "bank_closing": 2393104.56,
+  "payment_lines": 186,
+  "payment_total": 6854450.89,
+  "sha256": {
+    "REAL_detroit_open_checkbook.csv": "fa7d18b0af52ae15c5af9397e50c4793a95479ba1f42c4631e23cd2275dc070f",
+    "SIM_ap_open_invoices.csv": "c9b692b9d8dc675b1c94d1ec62dbccb3bc2f32b975b9b7c014b44efef54ca238",
+    "SIM_bank_statement.pdf": "01d803d2ad5ec1c77012021fe56c659500fa57a65920693ca0b237da8aa1e532",
+    "SIM_budget.csv": "dd9ad14c7b67617f2b597198fb15c82b3f6e7159ff3afa19bd4a9bd1b0328ff3",
+    "SIM_fixed_assets.csv": "273ebea7e6840d355acd5a3a79c28d60a58cbfe6e4e88449f8e8af8cf11a7aff",
+    "SIM_invoices/SIM_invoice_01.pdf": "b128379ca7db745e372a7f03a84a63e7774bc2b9bc14e0fbed9800d847cf4ba3",
+    "SIM_invoices/SIM_invoice_02.pdf": "06157cbb2b66b4ee368616bca138eb58d0d28759cef54625689a85e169d54394",
+    "SIM_invoices/SIM_invoice_03.pdf": "8214b36e4876be7ad8cc0d399e8badf022119864bca833b901b4fc02f69296a9",
+    "SIM_invoices/SIM_invoice_04.pdf": "9b8a41d1d9724038c617f0411e0ece5134435c8a0952551a533e0f577f6cacd6",
+    "SIM_invoices/SIM_invoice_05.pdf": "1814428c62c5dacf413b5242fea7d3960ac866290e2fc2d3cff54156f54a60c3",
+    "SIM_invoices/SIM_invoice_06.pdf": "a11cd35ecc6c14c3f6dd2749e671649727c8ca920d9014ec33b9b13514c0cf5f",
+    "SIM_invoices/SIM_invoice_07.pdf": "f520c8d549e367531aebd5a5428e5e5e599dcc3994a15f0ff944589d918332ec",
+    "SIM_invoices/SIM_invoice_08.pdf": "9668bd1adaa83904f483e822a1e59da310a6811a0ffa70fc813379cad3348fc4",
+    "SIM_invoices/SIM_invoice_09.pdf": "2539ff1c23a6e7539c55f894d5154571285fe93ae50d7986a16163535dd12737",
+    "SIM_invoices/SIM_invoice_10.pdf": "1e4ffac7929a6bc1f6558d1456419c0219fce1edcd24100e3f15eb0ce3262a4c",
+    "SIM_invoices/SIM_invoice_11.pdf": "1e7997953ce906f1fa3d1eba992b1aad4749c8a95e8c0cbf37ba411344c5e21c",
+    "SIM_invoices/SIM_invoice_12.pdf": "c1ca28fb0b1ce328d324d4575f792b0fd56121b9ff3e0fa212b3941128ce029c",
+    "SIM_invoices/SIM_invoice_13.pdf": "0666d851f74d8aac9baf7cceb6151bd97652b0fcbd306381080bb239ba6b15c6",
+    "SIM_invoices/SIM_invoice_14.pdf": "00b6af23f3b45985c1a475c93a159e72346b8d805474357e8f85665ec259d4dd",
+    "SIM_other_cash_activity.csv": "c85df78a34d750937468d2848845fefae269b0a532f61c6b26807ffac21f526a",
+    "SIM_prepaids.csv": "4fce2f584ac3742ff301c3ed227ad8532a249e825ff120f68c136a018a8f173d",
+    "SIM_trial_balance.csv": "4a3587279d82f8678cb658544aecad687ba5e4888661caf189d5d6b20dffa133"
+  }
+}

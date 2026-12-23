@@ -1,0 +1,15 @@
+vendor,invoice_number,invoice_date,service,department,description,amount,lines_add_up,source_file,source_row
+Fenwarden Facility Services LLC,FE-03474,2020-07-01,"July 1 to July 31, 2020",Municipal Parking,"Janitorial service, parking garages, July 2020",3244.56,True,SIM_invoice_01.pdf,page 1 of 1
+Pellworth Uniform Supply Co,PE-02430,2020-06-22,"June 16, 2020",Department of Public Works,Work uniforms and safety vests,3858.86,True,SIM_invoice_02.pdf,page 1 of 1
+Marrowby Traffic Controls LLC,MA-07583,2020-06-03,"June 2, 2020",Department of Public Works,Traffic signal maintenance call-outs,7670.57,True,SIM_invoice_03.pdf,page 1 of 1
+Quenby Hollow Aggregate Co,QU-02588,2020-07-06,"June 3, 2020",Department of Public Works,Cold patch asphalt mix,12041.49,True,SIM_invoice_04.pdf,page 1 of 1
+Brindlewick Fleet Parts LLC,BR-03383,2020-06-24,"June 23, 2020",Department of Public Works,"Brake and hydraulic repair, refuse truck 214",7096.9,True,SIM_invoice_05.pdf,page 1 of 1
+Marrowby Traffic Controls LLC,MA-07604,2020-06-14,"June 12, 2020",Municipal Parking,Pay station keypad repairs,4880.0,True,SIM_invoice_06.pdf,page 1 of 1
+Tallowmere Signs & Striping Inc,TA-05363,2020-06-09,"June 5, 2020",Department of Public Works,Reflective sign blanks and posts,7217.83,True,SIM_invoice_07.pdf,page 1 of 1
+Fenwarden Facility Services LLC,FE-03435,2020-06-26,"June 1 to June 30, 2020",Municipal Parking,"Janitorial service, parking garages, June 2020",7948.46,True,SIM_invoice_08.pdf,page 1 of 1
+Brindlewick Fleet Parts LLC,BR-03376,2020-06-08,"June 3, 2020",Department of Public Works,"Preventive maintenance service, street sweepers",5005.8,True,SIM_invoice_09.pdf,page 1 of 1
+Quenby Hollow Aggregate Co,QU-02501,2020-06-09,"June 7, 2020",Department of Public Works,"Crushed limestone, 21AA, delivered",11477.29,True,SIM_invoice_10.pdf,page 1 of 1
+Tallowmere Signs & Striping Inc,TA-05410,2020-06-26,"June 25, 2020",Municipal Parking,Replacement parking zone signs,2894.29,True,SIM_invoice_11.pdf,page 1 of 1
+Vantry Lane Software Inc,VA-04634,2020-06-19,"June 1 to June 30, 2020",Municipal Parking,"Permit system hosting, June 2020",5498.56,True,SIM_invoice_12.pdf,page 1 of 1
+Fenwarden Facility Services LLC,FE-03394,2020-06-06,"June 3, 2020",Municipal Parking,Garage elevator inspection and service,3885.88,True,SIM_invoice_13.pdf,page 1 of 1
+Corrowdale Engineering Group,CO-01650,2020-06-27,"June 25, 2020",Department of Public Works,"Design services, street reconstruction project",34245.76,True,SIM_invoice_14.pdf,page 1 of 1

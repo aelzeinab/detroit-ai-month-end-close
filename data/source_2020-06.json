@@ -1,0 +1,14 @@
+{
+  "source": "https://services2.arcgis.com/qvkbeam7Wirps6zC/arcgis/rest/services/Vendor_Spending/FeatureServer/0",
+  "filter": {
+    "party_type": "ORGANIZATION",
+    "accounting month": "2020-06",
+    "agency_desc": [
+      "Department of Public Works",
+      "Municipal Parking"
+    ]
+  },
+  "rows": 186,
+  "pulled_at_utc": "2026-12-23T20:16:28+00:00",
+  "note": "Real City of Detroit data, unaudited, historical. Organizations only."
+}

@@ -1,0 +1,5 @@
+prepaid_id,description,department,start,end,amount,gl_account,source_file,source_row
+PP-01,Fleet insurance policy,Department of Public Works,2019-07-01,2020-06-30,186000,6120,SIM_prepaids.csv,2
+PP-02,Pavement management software licence,Department of Public Works,2020-01-01,2020-12-31,38400,6090,SIM_prepaids.csv,3
+PP-03,Garage property insurance,Municipal Parking,2019-10-01,2020-09-30,57000,6120,SIM_prepaids.csv,4
+PP-04,Parking citation software licence,Municipal Parking,2020-03-01,2021-02-28,45600,6090,SIM_prepaids.csv,5

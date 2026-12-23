@@ -1,0 +1,9 @@
+asset_id,description,department,in_service,cost,salvage,life_years,source_file,source_row
+FA-001,Refuse truck 208,Department of Public Works,2016-09-14,268000,28000,8,SIM_fixed_assets.csv,2
+FA-002,Refuse truck 214,Department of Public Works,2018-03-05,291500,29000,8,SIM_fixed_assets.csv,3
+FA-003,Street sweeper 31,Department of Public Works,2017-07-20,224000,20000,7,SIM_fixed_assets.csv,4
+FA-004,Asphalt roller,Department of Public Works,2012-05-11,86000,6000,7,SIM_fixed_assets.csv,5
+FA-005,Sign shop router table,Department of Public Works,2019-11-25,41200,2000,10,SIM_fixed_assets.csv,6
+FA-006,Garage access gates,Municipal Parking,2018-10-01,132000,0,10,SIM_fixed_assets.csv,7
+FA-007,"Pay stations, set of 40",Municipal Parking,2016-01-18,318000,18000,7,SIM_fixed_assets.csv,8
+FA-008,Enforcement vehicle 12,Municipal Parking,2019-08-09,28400,4400,5,SIM_fixed_assets.csv,9

@@ -1,0 +1,72 @@
+{
+  "seed": 154071709788284,
+  "errors": [
+    {
+      "error": "Duplicate invoice",
+      "where": "SIM_ap_open_invoices.csv",
+      "ref": "FE-03435",
+      "also": "FE03435",
+      "amount": 7948.46,
+      "fix": "Remove the second entry"
+    },
+    {
+      "error": "Transposed amount",
+      "where": "SIM_ap_open_invoices.csv",
+      "ref": "TA-05410",
+      "wrong": 2849.29,
+      "right": 2894.29,
+      "fix": "Correct to the invoice PDF"
+    },
+    {
+      "error": "Miscoded expense",
+      "where": "SIM_ap_open_invoices.csv",
+      "ref": "QU-02501",
+      "wrong": 6050,
+      "right": 6020,
+      "fix": "Reclassify"
+    },
+    {
+      "error": "Missing accrual",
+      "where": "SIM_invoice_04.pdf",
+      "ref": "QU-02588",
+      "amount": 12041.49,
+      "right": 6020,
+      "fix": "Accrue to June: June work, invoiced in July, not on the list"
+    },
+    {
+      "error": "Vendor name variants",
+      "where": "SIM_ap_open_invoices.csv",
+      "ref": "Tallowmere Signs & Striping Inc",
+      "also": [
+        "Tallow Mere Signs & Striping",
+        "TALLOWMERE SIGNS AND STRIPING"
+      ],
+      "fix": "Map to one vendor"
+    },
+    {
+      "error": "Outstanding check",
+      "where": "SIM_bank_statement.pdf",
+      "ref": "251662",
+      "amount": 21909.53,
+      "fix": "Reconciling item, no entry"
+    },
+    {
+      "error": "Unrecorded bank fee",
+      "where": "SIM_bank_statement.pdf",
+      "ref": "FEE-0630",
+      "amount": 204.48,
+      "fix": "Record the fee"
+    }
+  ],
+  "leave_alone": [
+    {
+      "item": "July invoice for July work",
+      "where": "SIM_invoice_01.pdf",
+      "ref": "FE-03474"
+    },
+    {
+      "item": "Deposit in transit",
+      "ref": "DEP-0630"
+    }
+  ]
+}
