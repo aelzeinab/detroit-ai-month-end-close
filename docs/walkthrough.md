@@ -98,7 +98,7 @@ Claude's decisions are already in the log. Go through them as the real reviewer,
 3. Decide the eleven entries.
 4. Look at the payment lines of $100,000 or more.
 5. Read the variance explanations and change anything you would not say yourself.
-6. Check that Summary says "Ready to sign off", then replace Claude's name with yours on tasks 8 to 13 of the Checklist.
+6. Check that Summary says "Ready to sign off", then replace Claude's name with yours on tasks 8 to 12 of the Checklist.
 
 Keep a note of anything you override and why. That is your best interview material.
 
